@@ -1167,7 +1167,7 @@
     // backfill) + the same token and optimistic-queued bridge as every other
     // dispatch on the dashboard.
     var HIST = [{"sha": "1a671fa58f15634a1c21bfcb71650f90257c5b91", "short": "1a671fa", "msg": "serializes all data", "snapshots2": {"windows": {"have": 0, "total": 24}, "linux": {"have": 0, "total": 24}}}, {"sha": "d44678b7b7f53b410cc61e5d2d87123b7c9b763d", "short": "d44678b", "msg": "successful build", "snapshots2": {"windows": {"have": 0, "total": 24}, "linux": {"have": 0, "total": 24}}}, {"sha": "117b7e543cc04c760ab2062ddb6686a7cf210de2", "short": "117b7e5", "msg": "support for config of steps and devices", "snapshots2": {"windows": {"have": 0, "total": 24}, "linux": {"have": 0, "total": 24}}}, {"sha": "ac4151914d38d57bfc8e5bac0b81bb35e417ab31", "short": "ac41519", "msg": "Moving over from SVN", "snapshots2": {"windows": {"have": 0, "total": 24}, "linux": {"have": 0, "total": 24}}}];                        // [{sha, short, msg}] newest-first (project revisions)
-    var RAN = {"antidoc": 1, "masscompile": 1, "snapshots": 1, "vi-analyzer": 1};                     // {cap:1} caps with a result/active run somewhere in history
+    var RAN = {"snapshots": 1};                     // {cap:1} caps with a result/active run somewhere in history
     var CAP_META = {                            // label + sub for each known capability
       'snapshots':   ['VI Snapshots', 'Renders every changed VI (classic HTML snapshots)'],
       'snapshots2':  ['VI Browser 2.0 Snapshots', 'Renders position-aware snapshots for the VI Browser 2.0 view'],
@@ -1676,7 +1676,7 @@
   </script>
   <main class="lvci-main">
   <h1>CI Dashboard — MAL-Framework-API</h1>
-  <div class="sub">Last updated: 2026-11-29 02:07 UTC &nbsp;|&nbsp; Auto-refreshes every 15 min</div>
+  <div class="sub">Last updated: 2026-11-29 04:05 UTC &nbsp;|&nbsp; Auto-refreshes every 15 min</div>
   <div class="nav">
     <a href="https://github.com/elijah286/MAL-Framework-API">GitHub</a>
     <a href="https://github.com/elijah286/MAL-Framework-API/actions">Actions</a>
@@ -1821,11 +1821,11 @@
         </div>
       </td>
       <td style="text-align:center"><a href="#" class="cidash-run" data-cap="masscompile" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" title="Run Mass Compile for commit 1a671fa">&#9655;</a></td>
-      <td style="text-align:center" class="cidash-cap-cell" data-cap="vi-analyzer" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" data-ts="2026-06-18T22:08:37Z"><span class="cidash-chip cc-fail"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.75.75 0 1 1 1.06 1.06L9.06 8l3.22 3.22a.75.75 0 1 1-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 0 1-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"/></svg><a href="https://github.com/elijah286/MAL-Framework-API/actions/runs/27792334993" style="color:inherit">analyze</a></span></td>
+      <td style="text-align:center"><a href="#" class="cidash-run" data-cap="vi-analyzer" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" title="Run VI Analyzer for commit 1a671fa">&#9655;</a></td>
       <td style="text-align:center"><a href="#" class="cidash-run" data-cap="vidiff" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" title="Run VIDiff for commit 1a671fa">&#9655;</a></td>
       <td style="text-align:center" class="cidash-cap-cell" data-cap="snapshots" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" data-ts="" data-done="true"><span class="cidash-chip cc-info" title="Snapshots rendered for all 24 VIs in this revision"><a href="https://elijah286.github.io/MAL-Framework-API/vi-snapshots/index.html?sha=1a671fa58f15634a1c21bfcb71650f90257c5b91" style="color:inherit">24</a></span></td>
       <td style="text-align:center"><a href="#" class="cidash-run" data-cap="unit-tests" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" title="Run Unit Tests for commit 1a671fa">&#9655;</a></td>
-      <td style="text-align:center" class="cidash-cap-cell" data-cap="antidoc" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" data-ts="2026-06-18T22:09:00Z"><span class="cidash-chip cc-fail"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.75.75 0 1 1 1.06 1.06L9.06 8l3.22 3.22a.75.75 0 1 1-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 0 1-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"/></svg><a href="https://github.com/elijah286/MAL-Framework-API/actions/runs/27792339116" style="color:inherit">docs</a></span></td>
+      <td style="text-align:center"><a href="#" class="cidash-run" data-cap="antidoc" data-sha="1a671fa58f15634a1c21bfcb71650f90257c5b91" data-parent="d44678b7b7f53b410cc61e5d2d87123b7c9b763d" data-short="1a671fa" title="Run Antidoc for commit 1a671fa">&#9655;</a></td>
     </tr>
 
     <tr data-project="true" data-deponly="false">
@@ -1874,7 +1874,7 @@
           </div>
         </div>
       </td>
-      <td style="text-align:center" class="cidash-cap-cell" data-cap="masscompile" data-sha="ac4151914d38d57bfc8e5bac0b81bb35e417ab31" data-parent="" data-short="ac41519" data-ts="2026-06-18T22:08:09Z"><span class="cidash-chip cc-fail"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.75.75 0 1 1 1.06 1.06L9.06 8l3.22 3.22a.75.75 0 1 1-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 0 1-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"/></svg><a href="https://github.com/elijah286/MAL-Framework-API/actions/runs/27792315839" style="color:inherit">compile</a></span></td>
+      <td style="text-align:center"><a href="#" class="cidash-run" data-cap="masscompile" data-sha="ac4151914d38d57bfc8e5bac0b81bb35e417ab31" data-parent="" data-short="ac41519" title="Run Mass Compile for commit ac41519">&#9655;</a></td>
       <td style="text-align:center"><a href="#" class="cidash-run" data-cap="vi-analyzer" data-sha="ac4151914d38d57bfc8e5bac0b81bb35e417ab31" data-parent="" data-short="ac41519" title="Run VI Analyzer for commit ac41519">&#9655;</a></td>
       <td style="text-align:center"><a href="#" class="cidash-run" data-cap="vidiff" data-sha="ac4151914d38d57bfc8e5bac0b81bb35e417ab31" data-parent="" data-short="ac41519" title="Run VIDiff for commit ac41519">&#9655;</a></td>
       <td style="text-align:center" class="cidash-cap-cell" data-cap="snapshots" data-sha="ac4151914d38d57bfc8e5bac0b81bb35e417ab31" data-parent="" data-short="ac41519" data-ts="" data-done="true"><span class="cidash-chip cc-info" title="Snapshots rendered for all 24 VIs in this revision"><a href="https://elijah286.github.io/MAL-Framework-API/vi-snapshots/index.html?sha=ac4151914d38d57bfc8e5bac0b81bb35e417ab31" style="color:inherit">24</a></span></td>
